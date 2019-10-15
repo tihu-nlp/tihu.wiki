@@ -11,3 +11,6 @@
 |--|--|
 |<table dir="rtl"> <tr><th>توکن</th><th>نقش دستوری</th><th>آوا</th></tr><tr><td>عالمی</td><td>اسم</td><td>Alami</td></tr><tr><td>دیگر</td><td>ضمیر</td><td>digar</td></tr><tr><td>بباید</td><td>فعل</td><td>bebAyad</td></tr><tr><td>ساخت</td><td>فعل</td><td>sAxt</td></tr><tr><td>وز</td><td>حرف اضافه</td><td>vaz</td></tr><tr><td>نو</td><td>صفت</td><td>no</td></tr><tr><td>آدمی</td><td>اسم</td><td>Adami</td></tr></table>|<table dir="rtl"> <tr><th>توکن</th><th>نقش دستوری</th><th>آوا</th></tr><tr><td>آدمی</td><td>اسم</td><td>Adami</td></tr><tr><td>در</td><td>حرف اضافه</td><td>dar</td></tr><tr><td>عالم</td><td>اسم</td><td>alam</td></tr><tr><td>خاکی</td><td>صفت</td><td>xAki</td></tr><tr><td>نمی‌آید</td><td>فعل</td><td>nemiAyad</td></tr><tr><td>به</td><td>حرف اضافه</td><td>be</td></tr><tr><td>دست</td><td>اسم</td><td>dast</td></tr></table>|
 
+***
+
+[بعدی: کسره اضافه](Genitive) | [فهرست](Home) | [قبلی: آوا یابی](G2P)
