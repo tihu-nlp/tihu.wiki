@@ -1,6 +1,6 @@
 ## سنتز آوا
 
-ر انتها آوای بدست آمده به صوت تبدیل می‌شود. تیهو برای سنتر آوا از پروژه [امبرولا](https://github.com/numediart/MBROLA) و [ایسپیک](https://github.com/espeak-ng/espeak-ng) استفاده می‌کند.
+در انتها آوای بدست آمده به صوت تبدیل می‌شود. تیهو برای سنتر آوا از پروژه [امبرولا](https://github.com/numediart/MBROLA) و [ایسپیک](https://github.com/espeak-ng/espeak-ng) استفاده می‌کند.
 
 خروجی نهایی را میتوانید اینجا بشنوید:
 
